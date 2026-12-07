@@ -7,7 +7,7 @@ git clone --recursive https://github.com/r0binius/provadis-typst-example.git
 typst watch main.typ
 ```
 
-Neuen Stand der Vorlage holen: `git submodule update --remote provadis`, danach `provadis` committen. In diesem Repository öffnet Dependabot dafür täglich einen Pull Request. Die Parameter sind im Template-Repository beschrieben.
+Neuen Stand der Vorlage holen: `git submodule update --remote provadis`, danach `provadis` committen. In diesem Repository prüft Dependabot das täglich und öffnet bei einem neuen Stand einen Pull Request. Die Parameter sind im Template-Repository beschrieben.
 
 ## Inhalt
 
