@@ -1,14 +1,15 @@
 # provadis – Beispielarbeit
 
-Beispielarbeit für [provadis-typst-template](https://github.com/r0binius/provadis-typst-template), die jeden Parameter von `thesis` und jede Hilfsfunktion verwendet. Als Ausgangspunkt für eine eigene Arbeit gedacht: Das Paket liegt unter `provadis/` bei, eine Installation ist nicht nötig.
+Beispielarbeit für [provadis-typst-template](https://github.com/r0binius/provadis-typst-template), die jeden Parameter von `thesis` und jede Hilfsfunktion verwendet. Als Ausgangspunkt für eine eigene Arbeit gedacht. Das Paket ist als Submodule unter `provadis/` eingebunden, eine Installation ist nicht nötig.
 
 ```bash
+git clone --recursive https://github.com/r0binius/provadis-typst-example.git
 typst watch main.typ
 ```
 
 Alternativ in VS Code mit der Erweiterung [Tinymist](https://marketplace.visualstudio.com/items?itemName=myriad-dreamin.tinymist). Gesetzt wird in Times New Roman, die auf typst.app nicht verfügbar ist.
 
-Ein Update der Vorlage besteht darin, `provadis/` durch `lib.typ`, `typst.toml`, `src/` und `assets/` aus dem Template-Repository zu ersetzen. Dort sind auch alle Parameter beschrieben.
+Neuen Stand der Vorlage holen: `git submodule update --remote provadis`, danach `provadis` committen. Die Parameter sind im Template-Repository beschrieben.
 
 ## Inhalt
 

@@ -1,0 +1,4 @@
+[submodule "provadis"]
+	path = provadis
+	url = https://github.com/r0binius/provadis-typst-template.git
+	branch = main
