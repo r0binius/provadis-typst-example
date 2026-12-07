@@ -1,4 +1,4 @@
-#import "@local/provadis:0.1.0": ptable
+#import "../provadis/lib.typ": ptable
 
 = KI-Prompts und Antworten <anh:prompts>
 

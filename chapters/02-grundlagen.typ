@@ -1,4 +1,4 @@
-#import "@local/provadis:0.1.0": ptable
+#import "../provadis/lib.typ": ptable
 
 
 = Grundlagen <kap:grundlagen>

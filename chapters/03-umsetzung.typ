@@ -1,4 +1,4 @@
-#import "@local/provadis:0.1.0": ptable, flow
+#import "../provadis/lib.typ": ptable, flow
 
 = Umsetzung <kap:umsetzung>
 

@@ -1,4 +1,4 @@
-#import "@local/provadis:0.1.0": glspl, gls
+#import "../provadis/lib.typ": glspl, gls
 
 = Einleitung <kap:einleitung>
 

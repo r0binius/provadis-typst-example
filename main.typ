@@ -1,5 +1,5 @@
 // Beispiel: nutzt jeden Parameter und jede Hilfsfunktion der Vorlage.
-#import "@local/provadis:0.1.0": *
+#import "provadis/lib.typ": *
 
 #show: thesis.with(
   // --- Deckblatt ---------------------------------------------------------------
