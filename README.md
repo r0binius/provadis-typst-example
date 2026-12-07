@@ -7,9 +7,7 @@ git clone --recursive https://github.com/r0binius/provadis-typst-example.git
 typst watch main.typ
 ```
 
-Alternativ in VS Code mit der Erweiterung [Tinymist](https://marketplace.visualstudio.com/items?itemName=myriad-dreamin.tinymist). Gesetzt wird in Times New Roman, die auf typst.app nicht verfügbar ist.
-
-Neuen Stand der Vorlage holen: `git submodule update --remote provadis`, danach `provadis` committen. Die Parameter sind im Template-Repository beschrieben.
+Neuen Stand der Vorlage holen: `git submodule update --remote provadis`, danach `provadis` committen. In diesem Repository öffnet Dependabot dafür täglich einen Pull Request. Die Parameter sind im Template-Repository beschrieben.
 
 ## Inhalt
 
