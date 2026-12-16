@@ -38,12 +38,7 @@ Enthält ein Kasten Code, muss `kind: image` gesetzt werden, sonst zählt die Ab
 == Implementierung
 
 #figure(
-  ```python
-  @app.post("/bookings", status_code=201)
-  def create_booking(booking: Booking) -> Booking:
-      db.add(booking)
-      return booking
-  ```,
+  raw(read("../code/booking.py"), block: true, lang: "python"),
   caption: [Endpunkt zum Anlegen einer Buchung (eigene Darstellung).],
 ) <lst:booking>
 
