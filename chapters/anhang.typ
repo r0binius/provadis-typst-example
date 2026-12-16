@@ -1,3 +1,4 @@
+// Wird in main.typ über den Parameter appendix eingebunden, nicht per #include.
 #import "../provadis/lib.typ": ptable
 
 = KI-Prompts und Antworten <anh:prompts>

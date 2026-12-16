@@ -1,3 +1,4 @@
+// Kapitel werden in main.typ per #include eingebunden. Jedes Kapitel importiert die Hilfsfunktionen, die es nutzt; der Pfad ist relativ zu dieser Datei.
 #import "../provadis/lib.typ": glspl, gls
 
 = Einleitung <kap:einleitung>

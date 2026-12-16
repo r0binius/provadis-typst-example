@@ -2,6 +2,7 @@
 //   typst compile vortrag.typ                                  Folien
 //   typst compile --input notes=true vortrag.typ notizen.pdf   Folien mit Notizen auf zweitem Bildschirm
 #import "provadis/slides.typ": *
+// Optional: Diagramme (fletcher) und Pseudocode (lovelace), nur für „Ablauf einer Buchung“ und „Buchungsalgorithmus“
 #import "@preview/fletcher:0.6.0" as fletcher: diagram, node, edge
 #import "@preview/lovelace:0.3.1": pseudocode-list
 
@@ -12,6 +13,7 @@
   date: "15.01.2027",
   lang: "de",
 )
+// = Kapiteltrenner, == neue Folie mit Titel, === fette Zwischenüberschrift; #pause blendet den Rest schrittweise ein
 
 #title-slide()
 
@@ -42,6 +44,7 @@
 
 = Grundlagen
 
+// bg: false blendet das Hintergrundbild aus (für Tabellen und Diagramme)
 #slide(title: [HTTP-Methoden], bg: false)[
   #figure(
     table(
@@ -83,7 +86,7 @@ $ macron(t) = 1/n sum_(i=1)^n t_i $
 
 #slide(title: [Ablauf einer Buchung], bg: false)[
   #align(center, diagram(
-    node-stroke: 1pt + rgb("#005192"),
+    node-stroke: 1pt + palette.blue,
     node-inset: 10pt,
     spacing: (12em, 4em),
     node((0, 0), [Client]),

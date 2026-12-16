@@ -5,6 +5,7 @@ Beispielarbeit für [provadis-typst-template](https://github.com/r0binius/provad
 ```bash
 git clone --recursive https://github.com/r0binius/provadis-typst-example.git
 typst watch main.typ
+typst watch vortrag.typ
 ```
 
 Neuen Stand der Vorlage holen: `git submodule update --remote provadis`, danach `provadis` committen. In diesem Repository prüft Dependabot das täglich und öffnet bei einem neuen Stand einen Pull Request. Die Parameter sind im Template-Repository beschrieben.
@@ -18,3 +19,6 @@ Neuen Stand der Vorlage holen: `git submodule update --remote provadis`, danach 
 | Tabelle mit `style: "booktabs"` und Gruppenlinie, KI-Kennzeichnung, Formel, Begriffsliste, Gliederungsebenen 3 und 4 | `chapters/02-grundlagen.typ` |
 | Mehrseitige Tabelle mit Fortsetzungshinweis, `flow`-Diagramme (auch mit Code), Bild als Abbildung, Codeausschnitt, Link | `chapters/03-umsetzung.typ` |
 | Anhang mit A/B-Nummerierung und Tabelle A.1 | `chapters/anhang.typ` |
+| Vortrag mit allen Folientypen, Agenda mit Icons, schrittweisem Aufdecken, Notizen, fletcher-Diagramm, Pseudocode | `vortrag.typ` |
+
+Folien mit Notizen für einen zweiten Bildschirm: `typst compile --input notes=true vortrag.typ notizen.pdf`

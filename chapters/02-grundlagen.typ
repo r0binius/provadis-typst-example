@@ -1,6 +1,5 @@
 #import "../provadis/lib.typ": ptable
 
-
 = Grundlagen <kap:grundlagen>
 
 == HTTP-Methoden
@@ -14,7 +13,7 @@
     header: ([Methode], [Idempotent], [Zweck]),
     [GET], [ja], [Ressource lesen],
     [PUT], [ja], [Ressource ersetzen],
-    table.hline(stroke: 0.4pt),
+    table.hline(),
     [POST], [nein], [Ressource anlegen],
     [PATCH], [nein], [Ressource teilweise ändern],
   ),
